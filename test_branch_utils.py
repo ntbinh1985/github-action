@@ -13,4 +13,4 @@ def test_danh_sach_rong():
 def test_co_y_sai():
     du_lieu_gia = ["  thu-nghiem", "* main"]
     ket_qua = loc_branch_can_xoa(du_lieu_gia)
-    assert ket_qua == ["thu-nghiem"]
+    assert ket_qua == ["sai-co-y-lan-2"]
