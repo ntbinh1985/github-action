@@ -1,3 +1,4 @@
+#test chúc năng
 def loc_branch_can_xoa(danh_sach_dong, branch_bao_ve=["main", "master"]):
     danh_sach_branch = []
     for dong in danh_sach_dong:
