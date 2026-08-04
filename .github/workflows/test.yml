@@ -1,0 +1,25 @@
+name: Chạy Test Tự Động
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  chay-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Lấy code về máy ảo
+        uses: actions/checkout@v4
+
+      - name: Cài đặt Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Cài đặt pytest
+        run: pip install pytest
+
+      - name: Chạy test
+        run: pytest -v
