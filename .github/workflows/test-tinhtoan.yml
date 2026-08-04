@@ -20,4 +20,4 @@ jobs:
         run: pip install pytest
 
       - name: chạy kiểm tra giảm giá
-        run: pytest -v
+        run: pytest -v test_tinh_toan.py
