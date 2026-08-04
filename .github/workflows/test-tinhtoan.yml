@@ -1,0 +1,23 @@
+name: Kiểm tra giảm giá
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+jobs:
+  chay_kiem_tra:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Lấy code về máy ảo
+        uses: actions/checkout@v4
+
+      - name: Cài đặt python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+      
+      - name: cài đặt pytest
+        run: pip install pytest
+
+      - name: chạy kiểm tra giảm giá
+        run: pytest -v test_tinh_toan.py
